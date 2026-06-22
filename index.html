@@ -1,0 +1,160 @@
+<body>
+
+<div class="header">
+    <h1>Knowledge Base ITPS</h1>
+    <p>IT Operations Support Portal</p>
+</div>
+
+<div class="main-container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <div class="menu-title">MAIN MENU</div>
+
+        <a href="#" class="menu active">
+            📚 Knowledge Base
+        </a>
+
+        <a href="#" class="menu">
+            🚨 Incident Management
+        </a>
+
+        <a href="#" class="menu">
+            🔧 Problem Management
+        </a>
+
+        <a href="#" class="menu">
+            📋 SOP & Procedure
+        </a>
+
+        <a href="#" class="menu">
+            🖥 ATM Monitoring
+        </a>
+
+        <a href="#" class="menu">
+            🏦 TID Management
+        </a>
+
+        <a href="#" class="menu">
+            📊 Dashboard
+        </a>
+
+        <a href="#" class="menu">
+            📈 Monthly Report
+        </a>
+
+        <a href="#" class="menu">
+            👥 Vendor Management
+        </a>
+
+        <a href="#" class="menu">
+            📞 Escalation Matrix
+        </a>
+
+        <a href="#" class="menu">
+            ⚙ System Configuration
+        </a>
+
+        <a href="#" class="menu">
+            📄 Change Request
+        </a>
+
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <div class="search-container">
+            <input type="text"
+                   class="search-box"
+                   id="searchInput"
+                   placeholder="🔍 Search Knowledge Base..."
+                   onkeyup="searchKB()">
+        </div>
+
+        <div class="dashboard">
+
+            <div class="stat-card">
+                <h3>Total KB</h3>
+                <span>125</span>
+            </div>
+
+            <div class="stat-card">
+                <h3>Open Incident</h3>
+                <span>12</span>
+            </div>
+
+            <div class="stat-card">
+                <h3>Resolved</h3>
+                <span>113</span>
+            </div>
+
+            <div class="stat-card">
+                <h3>CR Active</h3>
+                <span>8</span>
+            </div>
+
+        </div>
+
+        <!-- KNOWLEDGE CONTENT -->
+        <div class="card searchable">
+
+            <div class="card-header">
+                <h2>Agent ATM Tidak Connected</h2>
+            </div>
+
+            <div class="card-body">
+
+                <span class="tag">CRITICAL</span>
+
+                <h3>Deskripsi</h3>
+                <p>
+                    Agent monitoring ATM tidak terkoneksi ke server.
+                </p>
+
+                <br>
+
+                <h3>Langkah Troubleshooting</h3>
+
+                <div class="step">
+                    <strong>1. Pengecekan Patch Folder C</strong>
+                    <br>
+                    Pastikan seluruh file agent tersedia.
+                </div>
+
+                <div class="step">
+                    <strong>2. Pengecekan Agent Running</strong>
+                    <br>
+                    Pastikan process berjalan pada Task Manager.
+                </div>
+
+                <div class="step">
+                    <strong>3. Pengecekan Firewall</strong>
+                    <br>
+                    Verifikasi inbound dan outbound rule.
+                </div>
+
+                <div class="step">
+                    <strong>4. Pengecekan Port</strong>
+                    <br>
+                    Jalankan netstat -ano.
+                </div>
+
+                <div class="step">
+                    <strong>5. Restart Service</strong>
+                </div>
+
+                <div class="step">
+                    <strong>6. Escalate ke ITPS L2</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
